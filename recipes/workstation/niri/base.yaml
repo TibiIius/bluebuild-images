@@ -9,7 +9,7 @@ modules:
   - type: dnf
     repos:
       copr:
-        - "avengemedia/dms"
+        - "duxlabs/dms"
         - "yalter/niri"
   - type: dnf
     install:
@@ -25,7 +25,8 @@ modules:
         - "quickshell"
         - "dms"
         - "greetd"
-        - "dms-greeter"
+        - "dux-greeter"
+        - "dux-icons"
         # GUI apps
         - "nautilus" # needed for file picker
         # DE essentials
@@ -49,6 +50,8 @@ modules:
         - "xdg-desktop-portal-gnome"
         - "gnome-keyring"
         - "gnome-online-accounts"
+        - "cups-pk-helper"
+        - "kf6-kimageformats"
         # Screen recording
         - "grim"
         - "slurp"
